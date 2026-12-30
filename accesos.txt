@@ -1,0 +1,7 @@
+FALLO root 203.0.113.5
+OK ana 192.0.2.10
+FALLO admin 203.0.113.5
+FALLO ana 192.0.2.10
+
+FALLO root 203.0.113.5
+FALLO luis 198.51.100.7
