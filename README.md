@@ -12,4 +12,4 @@ python accesos.py
 - Falla si hay líneas incompletas o si el límite no es un número.
 
 
-# HECHO SIN IA
+### HECHO SIN IA
